@@ -13,10 +13,11 @@ export const profile = {
   email: 'chenyue [d o t] liu [a t] mail [d o t] utoronto [d o t] ca',
   scholar: 'https://scholar.google.com/citations?user=k_pi_QMAAAAJ&hl=en',
   linkedin: 'https://www.linkedin.com/in/chenyuel/',
+  CV: 'https://drive.google.com/file/d/1kLC8c2ijSHpKiToBDaCr5FoehHcIvRYJ/view',
 }
 
 export const bio = [
-  'Welcome! I am a Ph.D candidate in the Department of Economics at the University of Toronto. I mainly do research in econometrics with a focus on treatment effects and nonparametric identification, and topics in labor economics.',
+  'Welcome! I am a Ph.D. candidate in the Department of Economics at the University of Toronto. I mainly do research in econometrics with a focus on treatment effects and nonparametric identification, and topics in labor economics.',
 ]
 
 export const jobMarketPaper = {
@@ -34,9 +35,12 @@ export const jobMarketPaper = {
 export const workingPapers = [
   {
     title: 'Identifying Local Quantile Treatment Effects With an Imperfect Instrument',
+    url: 'https://drive.google.com/file/d/1ew5LmMqM0lQQfdFhmvaRrWbSwr9OXF3z/view?usp=sharing',
+    meta: 'To be superseded by a forthcoming revision',
     abstract: [
-      'This paper explores how to complement an imperfect instrument using time. Full exogeneity of the instrument can be hard to argue in treatment effect studies. When the full exogeneity assumption does not fully hold, a weaker assumption, referred to as selection-on-type, may still be valid. Given an imperfect instrument that only satisfies this weaker assumption, researchers are left with a finite mixture of potential outcome distributions, which poses challenges in identifying the quantile treatment effects for each response type. This paper proposes a method to amplify the identifying power of an imperfect instrument through the crossing point of counterfactual mappings identified from time-homogeneous unobserved heterogeneity of outcomes. The crossing point is estimated using a GMM estimator, with the formulation of objective functions motivated by the quantile regression method. Given the estimates of the crossing point, the potential outcome distribution of each response type can be estimated from the finite mixture. The method proposed by this paper is further illustrated with an application to the Job Training Partnership Act (JTPA) program.',
+      'This paper explores how to complement an imperfect instrument using time. Full exogeneity of the instrument can be hard to argue in treatment effect studies. When the full exogeneity assumption does not hold, a weaker assumption, referred to as selection-on-type, may still be valid. Given an imperfect instrument that only satisfies this weaker assumption, researchers are left with a finite mixture of potential outcome distributions, which poses challenges in identifying the quantile treatment effects for each response type. This paper proposes a method to amplify the identifying power of an imperfect instrument through the crossing point of counterfactual mappings identified from time-homogeneous unobserved heterogeneity of outcomes. The crossing point is estimated using a GMM estimator, with the formulation of objective functions motivated by the quantile regression method. Given the estimates of the crossing point, the potential outcome distribution of each response type can be estimated from the finite mixture. The method proposed by this paper is further illustrated with an application to the Job Training Partnership Act (JTPA) program.',
     ],
+    lastUpdated: 'November 16, 2026',
   },
 ]
 
@@ -44,21 +48,21 @@ export const workingPapers = [
 // shows "Coming soon."
 export const teaching = [
   {
-    role: 'Course Instructor, University of Toronto',
-    courses: [
-      { course: 'Data Analysis and Applied Econometrics in Practice', years: '2024' },
-    ],
-  },
-  {
     role: 'Teaching Assistant, University of Toronto',
     courses: [
       { course: 'Econometrics I (PhD)', years: '2025' },
       { course: 'Machine Learning and Data Mining (MA)', years: '2023' },
-      { course: 'Economic Applications of Machine Learning', years: '2023' },
       { course: 'Program Evaluation (MPP)', years: '2023' },
+      { course: 'Economic Applications of Machine Learning', years: '2023' },
       { course: 'Applied Econometrics II', years: '2024, 2025, 2026' },
       { course: 'Applied Econometrics I', years: '2022, 2023, 2026' },
       { course: 'Foundation of Econometrics', years: '2021, 2022, 2023' },
+    ],
+  },
+  {
+    role: 'Course Instructor, University of Toronto',
+    courses: [
+      { course: 'Data Analysis and Applied Econometrics in Practice', years: '2024' },
     ],
   },
 ]

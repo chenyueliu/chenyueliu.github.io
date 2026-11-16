@@ -19,7 +19,8 @@
         :target="link.external ? '_blank' : null"
         :rel="link.external ? 'noopener' : null"
       >
-        <i :class="link.icon" aria-hidden="true"></i>
+        <i v-if="link.icon" :class="link.icon" aria-hidden="true"></i>
+        <span v-else class="cv-icon">CV</span>
       </a>
     </div>
   </div>
@@ -40,11 +41,20 @@ function openMail() {
 const links = computed(() =>
   [    { label: 'Google Scholar', icon: 'ai ai-google-scholar', href: profile.scholar },
     { label: 'LinkedIn', icon: 'fab fa-linkedin', href: profile.linkedin },
+    { label: 'CV', icon: null, href: profile.CV },
   ].map(link => ({ ...link, external: link.href.startsWith('http') })),
 )
 </script>
 
 <style scoped>
+.cv-icon {
+  font-size: 14px;
+  font-weight: bold;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
 .profile-links {
   display: flex;
   justify-content: center;
