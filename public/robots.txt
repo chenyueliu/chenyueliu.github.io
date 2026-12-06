@@ -1,0 +1,24 @@
+# Search engines may crawl the whole site
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: DuckDuckBot
+User-agent: Applebot
+Allow: /
+
+# Link previews when the site is shared on LinkedIn, X, Facebook or Slack
+User-agent: LinkedInBot
+User-agent: Twitterbot
+User-agent: facebookexternalhit
+User-agent: Slackbot
+Allow: /
+
+# Opt out of AI training by Google and Apple without leaving their search results
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+Disallow: /
+
+# Every other crawler, including AI scrapers such as GPTBot, ClaudeBot and CCBot
+User-agent: *
+Disallow: /
+
+Sitemap: https://chenyueliu.com/sitemap.xml
