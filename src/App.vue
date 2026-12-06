@@ -10,7 +10,7 @@ import AcademicLayout from '@/layouts/AcademicLayout.vue'
 const STYLES = ['modern', 'academic']
 
 // Chance that a page load shows the academic style; the rest show modern
-const ACADEMIC_SHARE = 0.7
+const ACADEMIC_SHARE = 0.5
 
 // A random style on every page load. Adding ?style=modern or ?style=academic
 // to the URL shows that one instead.
