@@ -110,7 +110,7 @@ const {
   min-height: 100vh;
   background: #faf8f5;
   color: #1a1a1a;
-  font-family: 'Spectral', Georgia, 'Times New Roman', serif;
+  font-family: 'Newsreader', 'Iowan Old Style', Georgia, 'Times New Roman', serif;
   font-size: 16px;
   line-height: 1.7;
   padding: 2rem;
@@ -127,10 +127,20 @@ const {
 
 .main {
   padding-right: 2rem;
+  /* Body text sized to match scalonico.github.io (1.2rem / 1.6) */
+  font-size: 1.2rem;
+  line-height: 1.6;
+}
+
+/* The header and sidebar keep the original Spectral; the body uses Newsreader */
+h1,
+.subtitle,
+.sidenav {
+  font-family: 'Spectral', Georgia, 'Times New Roman', serif;
 }
 
 h1 {
-  font-size: 2.5rem;
+  font-size: 3rem;
   font-weight: 700;
   line-height: 1.3;
   letter-spacing: 0.01em;
@@ -138,7 +148,7 @@ h1 {
 }
 
 .subtitle {
-  font-size: 1.1rem;
+  font-size: 1.3rem;
   font-weight: 300;
   color: #666;
   margin: 0.25rem 0 1rem;
@@ -147,7 +157,7 @@ h1 {
 /* Quiet uppercase section markers with a hairline rule above */
 .label {
   font-family: 'DM Sans', system-ui, sans-serif;
-  font-size: 0.72rem;
+  font-size: 0.86rem;
   font-weight: 500;
   text-transform: uppercase;
   letter-spacing: 0.12em;
@@ -173,6 +183,8 @@ a:hover {
 }
 
 .entry-title {
+  font-size: 1.25rem;
+  line-height: 1.25;
   font-weight: 600;
   color: #1f5a5a;
   margin-bottom: 0.25rem;
@@ -180,7 +192,7 @@ a:hover {
 
 .meta {
   display: block;
-  font-size: 0.85rem;
+  font-size: 0.925rem;
   color: #888;
 }
 
@@ -233,8 +245,8 @@ a:hover {
 }
 
 .sidenav-icons {
-  --profile-icon-size: 1.25rem;
-  --profile-icon-gap: 0.9rem;
+  --profile-icon-size: 1.5rem;
+  --profile-icon-gap: 1.1rem;
   color: #666;
   margin-bottom: 1.25rem;
 }
@@ -244,7 +256,7 @@ a:hover {
   padding: 0.5rem 1rem;
   margin: 0.25rem 0;
   font-family: 'DM Sans', system-ui, sans-serif;
-  font-size: 0.75rem;
+  font-size: 0.9rem;
   font-weight: 400;
   text-transform: uppercase;
   letter-spacing: 0.12em;
@@ -346,7 +358,7 @@ a:hover {
   }
 
   h1 {
-    font-size: 1.75rem;
+    font-size: 2.1rem;
   }
 
   .rabbit-gallery {

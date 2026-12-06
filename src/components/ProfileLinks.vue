@@ -20,7 +20,21 @@
         :rel="link.external ? 'noopener' : null"
       >
         <i v-if="link.icon" :class="link.icon" aria-hidden="true"></i>
-        <span v-else class="cv-icon">CV</span>
+        <!-- Document outline icon, same drawing as scalonico.github.io -->
+        <svg
+          v-else
+          class="cv-icon"
+          viewBox="0 0 24 24"
+          aria-hidden="true"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+          <path d="M14 2v6h6M8 13h8M8 17h8" />
+        </svg>
       </a>
     </div>
   </div>
@@ -48,11 +62,9 @@ const links = computed(() =>
 
 <style scoped>
 .cv-icon {
-  font-size: 14px;
-  font-weight: bold;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.125em;
 }
 
 .profile-links {
