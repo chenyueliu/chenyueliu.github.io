@@ -105,12 +105,34 @@ const {
 } = useRabbitVotes()
 </script>
 
+<style>
+/* Spectral for the digits 0-9 only, so numbers keep the earlier font while
+   all other body text uses Newsreader */
+@font-face {
+  font-family: 'Spectral Digits';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/spectral/v15/rnCr-xNNww_2s0amA9M5knjsS_ul.woff2) format('woff2');
+  unicode-range: U+0030-0039;
+}
+
+@font-face {
+  font-family: 'Spectral Digits';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/spectral/v15/rnCs-xNNww_2s0amA9vmtm3BafaPWnII.woff2) format('woff2');
+  unicode-range: U+0030-0039;
+}
+</style>
+
 <style scoped>
 .academic-page {
   min-height: 100vh;
   background: #faf8f5;
   color: #1a1a1a;
-  font-family: 'Newsreader', 'Iowan Old Style', Georgia, 'Times New Roman', serif;
+  font-family: 'Spectral Digits', 'Newsreader', 'Iowan Old Style', Georgia, 'Times New Roman', serif;
   font-size: 16px;
   line-height: 1.7;
   padding: 2rem;
